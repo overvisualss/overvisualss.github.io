@@ -105,3 +105,4 @@ dialog{border:0;color:var(--ink);background:#141417;border-radius:22px;padding:2
 @media(max-width:620px){.nav .ghost{display:none}.hero-in .btn{flex:1 1 100%}.hero::after{top:34%;background:linear-gradient(transparent,#0a0a0ce0 38%,#0a0a0c)}.m-list{grid-template-columns:minmax(0,1fr)}.m-list,.col{gap:10px}.col{display:contents}.stage{margin-inline:-8px;border-radius:20px;padding:8px}
 .shots button,.shots .w{grid-column:1/-1;height:62vw}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.note{margin-top:20px;max-width:72ch;color:var(--dim);font-size:15px;line-height:1.55}.note a{color:#fff}
