@@ -45,7 +45,7 @@ export async function menu(root, esp) {
 
   root.innerHTML = `<nav class="m-side" aria-label="Разделы меню"><img src="img/logo.webp" alt="" width="68" height="68"></nav>
 <div class="m-main"><div class="m-top"><label class="m-find">${icon("search")}<input id="menuFind" type="search" placeholder="Поиск функций…" autocomplete="off" aria-label="Поиск функций"></label>
-<p class="m-name"><b>OVER VISUALS</b><span>155+mc1.21.4</span></p><button class="m-reset" type="button" title="Вернуть всё как было" aria-label="Сбросить настройки меню">${icon("reset")}</button></div><div class="m-list" tabindex="-1"></div></div>`;
+<p class="m-name"><b>OVER VISUALS</b><span>156+mc1.21.4</span></p><button class="m-reset" type="button" title="Вернуть всё как было" aria-label="Сбросить настройки меню">${icon("reset")}</button></div><div class="m-list" tabindex="-1"></div></div>`;
   const sideEl = root.querySelector(".m-side"), list = root.querySelector(".m-list"), find = root.querySelector("#menuFind");
   CATS.forEach(([n, ic], i) => { const b = el("button", "m-cat", icon(ic) + `<span>${n}</span>`); b.type = "button"; b.onclick = () => { cat = i; q = find.value = ""; draw(true); }; sideEl.append(b); });
 
