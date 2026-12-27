@@ -1,6 +1,20 @@
 {
  "versions": [
   {
+   "v": "170",
+   "1.21.4": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/7e4862b97982ddf1f6ffcd504605afeb6dfd3867/dl/over-visuals-1.21.4.jar",
+    "size": 85927625,
+    "sha1": "859e06296921d5f5acdc313ae7ccc19cc4b829f1"
+   },
+   "1.21.11": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/7e4862b97982ddf1f6ffcd504605afeb6dfd3867/dl/over-visuals-1.21.11.jar",
+    "size": 85948956,
+    "sha1": "cc3fb7f0aa3bf62d54e83dbe0943918c9f7ad9fe"
+   },
+   "n": "Новое чёрно-белое меню, исправлено место меню и уведомлений"
+  },
+  {
    "v": "169",
    "1.21.4": {
     "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/c6b2ee7568b2ba9719d17f02932f875b90610969/dl/over-visuals-1.21.4.jar",
@@ -97,20 +111,6 @@
     "sha1": "635dc4e166098a38a5b66b177d3a2a399924d009"
    },
    "n": "Floating Lyrics: текст песни перед глазами, новый Better Near"
-  },
-  {
-   "v": "161",
-   "1.21.4": {
-    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/8f5f4884813dbd4c4a06f204b9ef41e0bf8107e7/dl/over-visuals-1.21.4.jar",
-    "size": 86112289,
-    "sha1": "1a798ae01f4258c5f9edbe41eb220fd73921fc6c"
-   },
-   "1.21.11": {
-    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/8f5f4884813dbd4c4a06f204b9ef41e0bf8107e7/dl/over-visuals-1.21.11.jar",
-    "size": 86138095,
-    "sha1": "d991b23a8cb444ebc137c3ae18322e010b6943bb"
-   },
-   "n": "Старое меню и новый гардероб с примеркой"
   }
  ]
 }
