@@ -1,6 +1,20 @@
 {
  "versions": [
   {
+   "v": "162",
+   "1.21.4": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/8e044cc0878b0673355a67f5fc442acb3a8877e4/dl/over-visuals-1.21.4.jar",
+    "size": 86142965,
+    "sha1": "e9716c520bda8dcc7e52a641f8df74ad61f4ffb6"
+   },
+   "1.21.11": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/8e044cc0878b0673355a67f5fc442acb3a8877e4/dl/over-visuals-1.21.11.jar",
+    "size": 86169876,
+    "sha1": "635dc4e166098a38a5b66b177d3a2a399924d009"
+   },
+   "n": "Floating Lyrics: текст песни перед глазами, новый Better Near"
+  },
+  {
    "v": "161",
    "1.21.4": {
     "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/8f5f4884813dbd4c4a06f204b9ef41e0bf8107e7/dl/over-visuals-1.21.4.jar",
@@ -97,20 +111,6 @@
     "sha1": "91ea423efa15a14f396b7e9afa5f03d7fcb7e8ec"
    },
    "n": "Физика HUD, шалкеры"
-  },
-  {
-   "v": "154",
-   "1.21.4": {
-    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/439660917b3cee00ec145a641275ff0e620ddea5/dl/over-visuals-1.21.4.jar",
-    "size": 86748255,
-    "sha1": "6899a211f5d006789daad5e33b8e22761c6b5d05"
-   },
-   "1.21.11": {
-    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/439660917b3cee00ec145a641275ff0e620ddea5/dl/over-visuals-1.21.11.jar",
-    "size": 86774868,
-    "sha1": "2ae36569c914b4b355a6bb24a6eb16d66e4b5344"
-   },
-   "n": "Выбор монеты"
   }
  ]
 }
