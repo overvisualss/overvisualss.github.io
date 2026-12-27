@@ -1,6 +1,20 @@
 {
  "versions": [
   {
+   "v": "167",
+   "1.21.4": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/3d30e11a88e0d18cca18a1f490e97220c40f85f4/dl/over-visuals-1.21.4.jar",
+    "size": 85924859,
+    "sha1": "0a9889c476c96fad0eb3310a5dc6137024c7e518"
+   },
+   "1.21.11": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/3d30e11a88e0d18cca18a1f490e97220c40f85f4/dl/over-visuals-1.21.11.jar",
+    "size": 85946154,
+    "sha1": "bd274382703f3fdeb778bb0b1173b448d3d8af22"
+   },
+   "n": "Убрана косметика для животных"
+  },
+  {
    "v": "166",
    "1.21.4": {
     "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/6fc372d8ff86150e7bd84fe57041629635a50719/dl/over-visuals-1.21.4.jar",
@@ -97,20 +111,6 @@
     "sha1": "a304c052e4c9714dae6e86ee45dbf8d462778512"
    },
    "n": "Trajectories из руки, новый инвентарь, починены Better Animations"
-  },
-  {
-   "v": "158",
-   "1.21.4": {
-    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/2076a00dcee867ccc72aaf28d81031170dca4465/dl/over-visuals-1.21.4.jar",
-    "size": 86083860,
-    "sha1": "e55bf6208db9a6601592c2287d5ca50daa8f7d5a"
-   },
-   "1.21.11": {
-    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/2076a00dcee867ccc72aaf28d81031170dca4465/dl/over-visuals-1.21.11.jar",
-    "size": 86109637,
-    "sha1": "23eb78513db1ae83174bbccc23715c474af773e4"
-   },
-   "n": "Без GPS, части тела в гардеробе"
   }
  ]
 }
