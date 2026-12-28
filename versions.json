@@ -1,6 +1,20 @@
 {
  "versions": [
   {
+   "v": "171",
+   "1.21.4": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/74e5459f31eb2d0a5c729e02dc6f4362bddb8d1b/dl/over-visuals-1.21.4.jar",
+    "size": 86200509,
+    "sha1": "bbff4c431bcea2d497905d628c99bc4d31b43580"
+   },
+   "1.21.11": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/74e5459f31eb2d0a5c729e02dc6f4362bddb8d1b/dl/over-visuals-1.21.11.jar",
+    "size": 86221820,
+    "sha1": "72baa769e3b7f87ef8b779eaa3998b9ad4ed8ad1"
+   },
+   "n": "Меню с вкладками и иконками, все HUD-панели видны в чате, новые вихри Jump Circles"
+  },
+  {
    "v": "170",
    "1.21.4": {
     "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/7e4862b97982ddf1f6ffcd504605afeb6dfd3867/dl/over-visuals-1.21.4.jar",
@@ -97,20 +111,6 @@
     "sha1": "186ff83a58e4a3f2fe3d17dffec3c52d8f9c168a"
    },
    "n": "Настоящий браузер в игре с окошком для видео, Pearl Screen, все анимации одним выключателем"
-  },
-  {
-   "v": "162",
-   "1.21.4": {
-    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/8e044cc0878b0673355a67f5fc442acb3a8877e4/dl/over-visuals-1.21.4.jar",
-    "size": 86142965,
-    "sha1": "e9716c520bda8dcc7e52a641f8df74ad61f4ffb6"
-   },
-   "1.21.11": {
-    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/8e044cc0878b0673355a67f5fc442acb3a8877e4/dl/over-visuals-1.21.11.jar",
-    "size": 86169876,
-    "sha1": "635dc4e166098a38a5b66b177d3a2a399924d009"
-   },
-   "n": "Floating Lyrics: текст песни перед глазами, новый Better Near"
   }
  ]
 }
