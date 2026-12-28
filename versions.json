@@ -1,6 +1,20 @@
 {
  "versions": [
   {
+   "v": "172",
+   "1.21.4": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/6a9a846dcb2dd6a3b490419ec20a73f8155131c8/dl/over-visuals-1.21.4.jar",
+    "size": 86321462,
+    "sha1": "e735c7f37ca84bf5d0859700fae39450c078796f"
+   },
+   "1.21.11": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/6a9a846dcb2dd6a3b490419ec20a73f8155131c8/dl/over-visuals-1.21.11.jar",
+    "size": 86342790,
+    "sha1": "25b55bc286183ce5d21f40224f5d5bf6c74de816"
+   },
+   "n": "38 новых киллэффектов: акула, KO, щупальца, тетрис, чёрная дыра, часы, плазма и другие"
+  },
+  {
    "v": "171",
    "1.21.4": {
     "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/74e5459f31eb2d0a5c729e02dc6f4362bddb8d1b/dl/over-visuals-1.21.4.jar",
@@ -97,20 +111,6 @@
     "sha1": "48fd6e2d2ceb2f2184804dc619e933ab51cc3bcb"
    },
    "n": "Shader Weather: снег и снежная земля, золотая осень, цветущая весна; окно игры называется Over Visuals"
-  },
-  {
-   "v": "164",
-   "1.21.4": {
-    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/60072aa874ac8f40a4c2b161cee690e374dc3126/dl/over-visuals-1.21.4.jar",
-    "size": 86188077,
-    "sha1": "f543c45318db63fc20e94dedf591a2143496873f"
-   },
-   "1.21.11": {
-    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/60072aa874ac8f40a4c2b161cee690e374dc3126/dl/over-visuals-1.21.11.jar",
-    "size": 86215066,
-    "sha1": "186ff83a58e4a3f2fe3d17dffec3c52d8f9c168a"
-   },
-   "n": "Настоящий браузер в игре с окошком для видео, Pearl Screen, все анимации одним выключателем"
   }
  ]
 }
