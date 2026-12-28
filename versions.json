@@ -1,6 +1,20 @@
 {
  "versions": [
   {
+   "v": "176",
+   "1.21.4": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/7c7844ecb2bb0436fa3c97668538ef363827b288/dl/over-visuals-1.21.4.jar",
+    "size": 87031352,
+    "sha1": "a4422cc7a979f3880e833a5c90c160ee90911e20"
+   },
+   "1.21.11": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/7c7844ecb2bb0436fa3c97668538ef363827b288/dl/over-visuals-1.21.11.jar",
+    "size": 87052934,
+    "sha1": "ce659a5c1fd2fb98359e83cde5b9e0ff4a73a0e0"
+   },
+   "n": "9 новых эффектов убийства, эффекты тотема (цепи, душа, глитч, карты), метель со следами на снегу и осень с листьями, серое меню с размытием"
+  },
+  {
    "v": "175",
    "1.21.4": {
     "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/9843993af61b9f3438b3c69287fc21ea628e4091/dl/over-visuals-1.21.4.jar",
@@ -97,20 +111,6 @@
     "sha1": "a351edb4172bb76d7e3b4ebb0ed938026592f27a"
    },
    "n": "Меню с вкладками сверху в стиле стекла"
-  },
-  {
-   "v": "168",
-   "1.21.4": {
-    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/12568636b036238237ccddae2045b6a6172f2f9c/dl/over-visuals-1.21.4.jar",
-    "size": 85939137,
-    "sha1": "b8da730e0dbfbd643a5c2c2ff33f0a82ea539cab"
-   },
-   "1.21.11": {
-    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/12568636b036238237ccddae2045b6a6172f2f9c/dl/over-visuals-1.21.11.jar",
-    "size": 85960557,
-    "sha1": "5af824447cf98692d922685dcdbf8885abf492bf"
-   },
-   "n": "Новое чёрно-белое меню и всплывающие уведомления о включении функций"
   }
  ]
 }
