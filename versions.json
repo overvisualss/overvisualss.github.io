@@ -1,6 +1,20 @@
 {
  "versions": [
   {
+   "v": "174",
+   "1.21.4": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/12e8c33b04d5bff49716c5b2a92a2cbf7af4a621/dl/over-visuals-1.21.4.jar",
+    "size": 86326488,
+    "sha1": "06fd1d8475586ff063eb5fc3c88104c040448c6a"
+   },
+   "1.21.11": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/12e8c33b04d5bff49716c5b2a92a2cbf7af4a621/dl/over-visuals-1.21.11.jar",
+    "size": 86347915,
+    "sha1": "beff77ed2225bf8caf5aec2beefe3c33410345c0"
+   },
+   "n": "Уведомления можно перетаскивать, NoRender убирает пузырьки эффектов, криты и сердечки, зелёные ползунки в меню"
+  },
+  {
    "v": "173",
    "1.21.4": {
     "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/e5fc61a5f1dff4149cd7fb23a3b9680b3d56ef99/dl/over-visuals-1.21.4.jar",
@@ -97,20 +111,6 @@
     "sha1": "bd274382703f3fdeb778bb0b1173b448d3d8af22"
    },
    "n": "Убрана косметика для животных"
-  },
-  {
-   "v": "166",
-   "1.21.4": {
-    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/6fc372d8ff86150e7bd84fe57041629635a50719/dl/over-visuals-1.21.4.jar",
-    "size": 85928689,
-    "sha1": "aa5085188b6c75d091424efeec0fc8797c136c94"
-   },
-   "1.21.11": {
-    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/6fc372d8ff86150e7bd84fe57041629635a50719/dl/over-visuals-1.21.11.jar",
-    "size": 85949983,
-    "sha1": "39a6856c0c7d92520237e56351e3e087b66b10fa"
-   },
-   "n": "Праздничная косметика на животных: новогодняя шапка, усы, очки, рожки, корона и другое"
   }
  ]
 }
