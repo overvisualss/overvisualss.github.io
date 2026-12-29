@@ -1,6 +1,20 @@
 {
  "versions": [
   {
+   "v": "183",
+   "1.21.4": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/0ecd15271863e9fae2358ca023a159a799fd8c36/dl/over-visuals-1.21.4.jar",
+    "size": 85773669,
+    "sha1": "a8cb0c3b0d10cd17d40343872503bd2897a3770c"
+   },
+   "1.21.11": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/0ecd15271863e9fae2358ca023a159a799fd8c36/dl/over-visuals-1.21.11.jar",
+    "size": 85795487,
+    "sha1": "47fccc5ffd0c8ab12d08bf010b91be3101c55769"
+   },
+   "n": "Под окном меню ряд значков: гардероб, ножи, редактор HUD, текстуры, Modrinth, браузер, избранное, конфиги и настройки; колонки с надписями больше нет"
+  },
+  {
    "v": "182",
    "1.21.4": {
     "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/8d6625c56ade63e3510edaab4518ada8837bdd17/dl/over-visuals-1.21.4.jar",
@@ -97,20 +111,6 @@
     "sha1": "ce659a5c1fd2fb98359e83cde5b9e0ff4a73a0e0"
    },
    "n": "9 новых эффектов убийства, эффекты тотема (цепи, душа, глитч, карты), метель со следами на снегу и осень с листьями, серое меню с размытием"
-  },
-  {
-   "v": "175",
-   "1.21.4": {
-    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/9843993af61b9f3438b3c69287fc21ea628e4091/dl/over-visuals-1.21.4.jar",
-    "size": 86460993,
-    "sha1": "a33ff3969f541ed7fd72bcf769cf10710bdb5a37"
-   },
-   "1.21.11": {
-    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/9843993af61b9f3438b3c69287fc21ea628e4091/dl/over-visuals-1.21.11.jar",
-    "size": 86456834,
-    "sha1": "62d46a66df8acffcca161955931889f2f5bc25c1"
-   },
-   "n": "Новое меню из матового стекла, ватермарка вместо Dynamic Island, смена скина и библиотека из 30 скинов"
   }
  ]
 }
