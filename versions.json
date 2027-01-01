@@ -1,6 +1,20 @@
 {
  "versions": [
   {
+   "v": "196",
+   "1.21.4": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/4607c6583a9d12423e518a818b5689a080ccc1d1/dl/over-visuals-1.21.4.jar",
+    "size": 62052766,
+    "sha1": "f3b60add4d4309bb54344ff2d49cce2b1f370eac"
+   },
+   "1.21.11": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/4607c6583a9d12423e518a818b5689a080ccc1d1/dl/over-visuals-1.21.11.jar",
+    "size": 62075980,
+    "sha1": "406473ee0418cfd9da8e156d54d25d2bbc8fedde"
+   },
+   "n": "Окно Server Helper, руки в чате"
+  },
+  {
    "v": "195",
    "1.21.4": {
     "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/d1cbc96f2ebe276c40dbade670f0e315b089dcea/dl/over-visuals-1.21.4.jar",
@@ -97,20 +111,6 @@
     "sha1": "4836f06892d2caef7d11c46917e72912f1aa1bc6"
    },
    "n": "Главное меню как на игровой приставке"
-  },
-  {
-   "v": "188",
-   "1.21.4": {
-    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/1dadd371ce2a01410f3bcfc5da1a5857a8c68f55/dl/over-visuals-1.21.4.jar",
-    "size": 86920740,
-    "sha1": "a1bfc235226a0f82fa4fbffc62b211d80097dbbb"
-   },
-   "1.21.11": {
-    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/1dadd371ce2a01410f3bcfc5da1a5857a8c68f55/dl/over-visuals-1.21.11.jar",
-    "size": 86944054,
-    "sha1": "bafcca652261734d836be81cc5909b890f9b8ce5"
-   },
-   "n": "Возвращён прежний FPS Boost"
   }
  ]
 }
