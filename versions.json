@@ -1,6 +1,20 @@
 {
  "versions": [
   {
+   "v": "198",
+   "1.21.4": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/07d7c0ae6eda840bdfc218dbba4c4fb7ec9ba6d4/dl/over-visuals-1.21.4.jar",
+    "size": 62055675,
+    "sha1": "345e94c946b0d0dabff35195041a9d0cb09ff5e2"
+   },
+   "1.21.11": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/07d7c0ae6eda840bdfc218dbba4c4fb7ec9ba6d4/dl/over-visuals-1.21.11.jar",
+    "size": 62078931,
+    "sha1": "ef16e511b57933d0cd84a822c77f44d66962cc46"
+   },
+   "n": "Новое главное меню и фоны"
+  },
+  {
    "v": "197",
    "1.21.4": {
     "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/a3424de92ac619cd6f4c82b940e82f7eea48dc02/dl/over-visuals-1.21.4.jar",
@@ -97,20 +111,6 @@
     "sha1": "7196c422b79f623a1ec3fedc21307ae99f951651"
    },
    "n": "Герои в небе, осмотр предметов на R, 10 эмоций"
-  },
-  {
-   "v": "190",
-   "1.21.4": {
-    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/edc5e3148c3367a03c96f2e32a0097e73aeb94f9/dl/over-visuals-1.21.4.jar",
-    "size": 86920854,
-    "sha1": "8100aa8abbadf23ecebb27257ee076602e2aec1a"
-   },
-   "1.21.11": {
-    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/edc5e3148c3367a03c96f2e32a0097e73aeb94f9/dl/over-visuals-1.21.11.jar",
-    "size": 86944164,
-    "sha1": "7ddca1645239e94970e2497d3e580bab56910d57"
-   },
-   "n": "Возвращено прежнее главное меню"
   }
  ]
 }
