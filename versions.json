@@ -1,6 +1,20 @@
 {
  "versions": [
   {
+   "v": "200",
+   "1.21.4": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/480436a133e468248c960dff6e4c3ba43ed14640/dl/over-visuals-1.21.4.jar",
+    "size": 62169130,
+    "sha1": "eddcd6137bd4c67f47b660bfa8468f3dbcce50e3"
+   },
+   "1.21.11": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/480436a133e468248c960dff6e4c3ba43ed14640/dl/over-visuals-1.21.11.jar",
+    "size": 62192429,
+    "sha1": "378e054ae8cd791668effe8e7a5d79b8cdc33788"
+   },
+   "n": "Колесо Auto Swap, Fast Move, Target HUD"
+  },
+  {
    "v": "199",
    "1.21.4": {
     "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/bbd0b0c2b1c7530acd2e85be143f09aa8021aea5/dl/over-visuals-1.21.4.jar",
@@ -97,20 +111,6 @@
     "sha1": "e27bcad1b42952c5f4ee3332b63bc00a9fd9002c"
    },
    "n": "Персонаж «Хряк в смокинге»"
-  },
-  {
-   "v": "192",
-   "1.21.4": {
-    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/d80771505d0293f5dca4dd8a5afb726ed9db9637/dl/over-visuals-1.21.4.jar",
-    "size": 86981871,
-    "sha1": "41f85ed8b5e77bab0d117d9e040e3c906747101e"
-   },
-   "1.21.11": {
-    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/d80771505d0293f5dca4dd8a5afb726ed9db9637/dl/over-visuals-1.21.11.jar",
-    "size": 87005202,
-    "sha1": "98b93b60f2452299c9125f300349fd16f7a5e0a8"
-   },
-   "n": "Кости, Шарфы, Мешок конфет, медленный осмотр"
   }
  ]
 }
