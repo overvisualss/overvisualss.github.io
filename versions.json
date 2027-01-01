@@ -1,6 +1,20 @@
 {
  "versions": [
   {
+   "v": "201",
+   "1.21.4": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/e042bef2f302aca15580cfa9625423e17b5fdbef/dl/over-visuals-1.21.4.jar",
+    "size": 62553411,
+    "sha1": "8edcbb5bfbd6a2e29541d22b0b517f790ec68455"
+   },
+   "1.21.11": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/e042bef2f302aca15580cfa9625423e17b5fdbef/dl/over-visuals-1.21.11.jar",
+    "size": 62576727,
+    "sha1": "ac457d4439f61926e15771aeabdc971ee16e679a"
+   },
+   "n": "Штаны, обувь, новые кофты, футболка с фото"
+  },
+  {
    "v": "200",
    "1.21.4": {
     "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/480436a133e468248c960dff6e4c3ba43ed14640/dl/over-visuals-1.21.4.jar",
@@ -97,20 +111,6 @@
     "sha1": "01a49b0173b72d26c18486e208f4f94d53f7c531"
    },
    "n": "Новое меню"
-  },
-  {
-   "v": "193",
-   "1.21.4": {
-    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/55593e98b744ab32086cd0be2aee062352483acf/dl/over-visuals-1.21.4.jar",
-    "size": 87048521,
-    "sha1": "ef546e97463fa6ca62d70ba24f4863a904d9b3dc"
-   },
-   "1.21.11": {
-    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/55593e98b744ab32086cd0be2aee062352483acf/dl/over-visuals-1.21.11.jar",
-    "size": 87071758,
-    "sha1": "e27bcad1b42952c5f4ee3332b63bc00a9fd9002c"
-   },
-   "n": "Персонаж «Хряк в смокинге»"
   }
  ]
 }
