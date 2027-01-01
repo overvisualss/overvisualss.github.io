@@ -1,1 +1,116 @@
-{"versions": [{"v": "193", "1.21.4": {"url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/55593e98b744ab32086cd0be2aee062352483acf/dl/over-visuals-1.21.4.jar", "size": 87048521, "sha1": "ef546e97463fa6ca62d70ba24f4863a904d9b3dc"}, "1.21.11": {"url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/55593e98b744ab32086cd0be2aee062352483acf/dl/over-visuals-1.21.11.jar", "size": 87071758, "sha1": "e27bcad1b42952c5f4ee3332b63bc00a9fd9002c"}, "n": "Персонаж «Хряк в смокинге»"}, {"v": "192", "1.21.4": {"url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/d80771505d0293f5dca4dd8a5afb726ed9db9637/dl/over-visuals-1.21.4.jar", "size": 86981871, "sha1": "41f85ed8b5e77bab0d117d9e040e3c906747101e"}, "1.21.11": {"url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/d80771505d0293f5dca4dd8a5afb726ed9db9637/dl/over-visuals-1.21.11.jar", "size": 87005202, "sha1": "98b93b60f2452299c9125f300349fd16f7a5e0a8"}, "n": "Кости, Шарфы, Мешок конфет, медленный осмотр"}, {"v": "191", "1.21.4": {"url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/bd9b36bf904053295cbcfbd53fa7dd745c2c7ee5/dl/over-visuals-1.21.4.jar", "size": 86946116, "sha1": "7a0534261fdc651ce37ccb44c1076166849c7c72"}, "1.21.11": {"url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/bd9b36bf904053295cbcfbd53fa7dd745c2c7ee5/dl/over-visuals-1.21.11.jar", "size": 86969443, "sha1": "7196c422b79f623a1ec3fedc21307ae99f951651"}, "n": "Герои в небе, осмотр предметов на R, 10 эмоций"}, {"v": "190", "1.21.4": {"url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/edc5e3148c3367a03c96f2e32a0097e73aeb94f9/dl/over-visuals-1.21.4.jar", "size": 86920854, "sha1": "8100aa8abbadf23ecebb27257ee076602e2aec1a"}, "1.21.11": {"url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/edc5e3148c3367a03c96f2e32a0097e73aeb94f9/dl/over-visuals-1.21.11.jar", "size": 86944164, "sha1": "7ddca1645239e94970e2497d3e580bab56910d57"}, "n": "Возвращено прежнее главное меню"}, {"v": "189", "1.21.4": {"url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/43e26163d253d2cfe44f6024f418d606246f8373/dl/over-visuals-1.21.4.jar", "size": 89107907, "sha1": "63f0060393b22c7b0706e1eb9bd2762494927f6c"}, "1.21.11": {"url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/43e26163d253d2cfe44f6024f418d606246f8373/dl/over-visuals-1.21.11.jar", "size": 89131140, "sha1": "4836f06892d2caef7d11c46917e72912f1aa1bc6"}, "n": "Главное меню как на игровой приставке"}, {"v": "188", "1.21.4": {"url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/1dadd371ce2a01410f3bcfc5da1a5857a8c68f55/dl/over-visuals-1.21.4.jar", "size": 86920740, "sha1": "a1bfc235226a0f82fa4fbffc62b211d80097dbbb"}, "1.21.11": {"url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/1dadd371ce2a01410f3bcfc5da1a5857a8c68f55/dl/over-visuals-1.21.11.jar", "size": 86944054, "sha1": "bafcca652261734d836be81cc5909b890f9b8ce5"}, "n": "Возвращён прежний FPS Boost"}, {"v": "187", "1.21.4": {"url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/4ff8fa923f20462fb99429c61f673e7b2640afd5/dl/over-visuals-1.21.4.jar", "size": 86936664, "sha1": "c9b2c9d8494df2481bcce29c5ec821568ac47295"}, "1.21.11": {"url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/4ff8fa923f20462fb99429c61f673e7b2640afd5/dl/over-visuals-1.21.11.jar", "size": 86956924, "sha1": "cef2ce714c920df9e3f45f12bfd4d371d49ab2c9"}, "n": "Sodium одной кнопкой в FPS Boost, живая трава и естественное солнце в Shaders"}, {"v": "186", "1.21.4": {"url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/18f96ccec0e299322ba42d93af1c281b535ca1a7/dl/over-visuals-1.21.4.jar", "size": 86916285, "sha1": "31713dd538f9686b7554898ab0e6385d3b8257b6"}, "1.21.11": {"url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/18f96ccec0e299322ba42d93af1c281b535ca1a7/dl/over-visuals-1.21.11.jar", "size": 86935488, "sha1": "ab709211af1286c73208ddc13e588089e276014f"}, "n": "Убран белый след с брызгами за лодкой в Boat Skins"}]}
+{
+ "versions": [
+  {
+   "v": "194",
+   "1.21.4": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/494eb094f4cf02d14f0925b89c371ab1f428503e/dl/over-visuals-1.21.4.jar",
+    "size": 87051398,
+    "sha1": "64a87712f8cf95abbf168cfc21b79b9d13c2a510"
+   },
+   "1.21.11": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/494eb094f4cf02d14f0925b89c371ab1f428503e/dl/over-visuals-1.21.11.jar",
+    "size": 87074638,
+    "sha1": "01a49b0173b72d26c18486e208f4f94d53f7c531"
+   },
+   "n": "Новое меню"
+  },
+  {
+   "v": "193",
+   "1.21.4": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/55593e98b744ab32086cd0be2aee062352483acf/dl/over-visuals-1.21.4.jar",
+    "size": 87048521,
+    "sha1": "ef546e97463fa6ca62d70ba24f4863a904d9b3dc"
+   },
+   "1.21.11": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/55593e98b744ab32086cd0be2aee062352483acf/dl/over-visuals-1.21.11.jar",
+    "size": 87071758,
+    "sha1": "e27bcad1b42952c5f4ee3332b63bc00a9fd9002c"
+   },
+   "n": "Персонаж «Хряк в смокинге»"
+  },
+  {
+   "v": "192",
+   "1.21.4": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/d80771505d0293f5dca4dd8a5afb726ed9db9637/dl/over-visuals-1.21.4.jar",
+    "size": 86981871,
+    "sha1": "41f85ed8b5e77bab0d117d9e040e3c906747101e"
+   },
+   "1.21.11": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/d80771505d0293f5dca4dd8a5afb726ed9db9637/dl/over-visuals-1.21.11.jar",
+    "size": 87005202,
+    "sha1": "98b93b60f2452299c9125f300349fd16f7a5e0a8"
+   },
+   "n": "Кости, Шарфы, Мешок конфет, медленный осмотр"
+  },
+  {
+   "v": "191",
+   "1.21.4": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/bd9b36bf904053295cbcfbd53fa7dd745c2c7ee5/dl/over-visuals-1.21.4.jar",
+    "size": 86946116,
+    "sha1": "7a0534261fdc651ce37ccb44c1076166849c7c72"
+   },
+   "1.21.11": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/bd9b36bf904053295cbcfbd53fa7dd745c2c7ee5/dl/over-visuals-1.21.11.jar",
+    "size": 86969443,
+    "sha1": "7196c422b79f623a1ec3fedc21307ae99f951651"
+   },
+   "n": "Герои в небе, осмотр предметов на R, 10 эмоций"
+  },
+  {
+   "v": "190",
+   "1.21.4": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/edc5e3148c3367a03c96f2e32a0097e73aeb94f9/dl/over-visuals-1.21.4.jar",
+    "size": 86920854,
+    "sha1": "8100aa8abbadf23ecebb27257ee076602e2aec1a"
+   },
+   "1.21.11": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/edc5e3148c3367a03c96f2e32a0097e73aeb94f9/dl/over-visuals-1.21.11.jar",
+    "size": 86944164,
+    "sha1": "7ddca1645239e94970e2497d3e580bab56910d57"
+   },
+   "n": "Возвращено прежнее главное меню"
+  },
+  {
+   "v": "189",
+   "1.21.4": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/43e26163d253d2cfe44f6024f418d606246f8373/dl/over-visuals-1.21.4.jar",
+    "size": 89107907,
+    "sha1": "63f0060393b22c7b0706e1eb9bd2762494927f6c"
+   },
+   "1.21.11": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/43e26163d253d2cfe44f6024f418d606246f8373/dl/over-visuals-1.21.11.jar",
+    "size": 89131140,
+    "sha1": "4836f06892d2caef7d11c46917e72912f1aa1bc6"
+   },
+   "n": "Главное меню как на игровой приставке"
+  },
+  {
+   "v": "188",
+   "1.21.4": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/1dadd371ce2a01410f3bcfc5da1a5857a8c68f55/dl/over-visuals-1.21.4.jar",
+    "size": 86920740,
+    "sha1": "a1bfc235226a0f82fa4fbffc62b211d80097dbbb"
+   },
+   "1.21.11": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/1dadd371ce2a01410f3bcfc5da1a5857a8c68f55/dl/over-visuals-1.21.11.jar",
+    "size": 86944054,
+    "sha1": "bafcca652261734d836be81cc5909b890f9b8ce5"
+   },
+   "n": "Возвращён прежний FPS Boost"
+  },
+  {
+   "v": "187",
+   "1.21.4": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/4ff8fa923f20462fb99429c61f673e7b2640afd5/dl/over-visuals-1.21.4.jar",
+    "size": 86936664,
+    "sha1": "c9b2c9d8494df2481bcce29c5ec821568ac47295"
+   },
+   "1.21.11": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/4ff8fa923f20462fb99429c61f673e7b2640afd5/dl/over-visuals-1.21.11.jar",
+    "size": 86956924,
+    "sha1": "cef2ce714c920df9e3f45f12bfd4d371d49ab2c9"
+   },
+   "n": "Sodium одной кнопкой в FPS Boost, живая трава и естественное солнце в Shaders"
+  }
+ ]
+}
