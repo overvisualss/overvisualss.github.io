@@ -1,6 +1,20 @@
 {
  "versions": [
   {
+   "v": "195",
+   "1.21.4": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/d1cbc96f2ebe276c40dbade670f0e315b089dcea/dl/over-visuals-1.21.4.jar",
+    "size": 61406092,
+    "sha1": "d82b0402682811c9aa14c1ecadcaeffa541c8524"
+   },
+   "1.21.11": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/d1cbc96f2ebe276c40dbade670f0e315b089dcea/dl/over-visuals-1.21.11.jar",
+    "size": 61429293,
+    "sha1": "facb376dc5b79e4b895c98f551555e9f7c758371"
+   },
+   "n": "Гардероб в меню, Server Helper"
+  },
+  {
    "v": "194",
    "1.21.4": {
     "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/494eb094f4cf02d14f0925b89c371ab1f428503e/dl/over-visuals-1.21.4.jar",
@@ -97,20 +111,6 @@
     "sha1": "bafcca652261734d836be81cc5909b890f9b8ce5"
    },
    "n": "Возвращён прежний FPS Boost"
-  },
-  {
-   "v": "187",
-   "1.21.4": {
-    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/4ff8fa923f20462fb99429c61f673e7b2640afd5/dl/over-visuals-1.21.4.jar",
-    "size": 86936664,
-    "sha1": "c9b2c9d8494df2481bcce29c5ec821568ac47295"
-   },
-   "1.21.11": {
-    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/4ff8fa923f20462fb99429c61f673e7b2640afd5/dl/over-visuals-1.21.11.jar",
-    "size": 86956924,
-    "sha1": "cef2ce714c920df9e3f45f12bfd4d371d49ab2c9"
-   },
-   "n": "Sodium одной кнопкой в FPS Boost, живая трава и естественное солнце в Shaders"
   }
  ]
 }
