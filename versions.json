@@ -1,6 +1,20 @@
 {
  "versions": [
   {
+   "v": "205",
+   "1.21.4": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/41b70881319b821c6242699e29ff54302240585f/dl/over-visuals-1.21.4.jar",
+    "size": 62860707,
+    "sha1": "ac848ed1be82c0414c89e833e494b250f3187526"
+   },
+   "1.21.11": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/41b70881319b821c6242699e29ff54302240585f/dl/over-visuals-1.21.11.jar",
+    "size": 62883462,
+    "sha1": "e58f7549839b0ec4e7a3a30dcf90b5097517beb7"
+   },
+   "n": "Исправлены часы при ударе и View Model в чате"
+  },
+  {
    "v": "204",
    "1.21.4": {
     "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/d63aed140ba23dcf5f2716a05064a1b2657e66f0/dl/over-visuals-1.21.4.jar",
@@ -97,20 +111,6 @@
     "sha1": "ef16e511b57933d0cd84a822c77f44d66962cc46"
    },
    "n": "Новое главное меню и фоны"
-  },
-  {
-   "v": "197",
-   "1.21.4": {
-    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/a3424de92ac619cd6f4c82b940e82f7eea48dc02/dl/over-visuals-1.21.4.jar",
-    "size": 62053425,
-    "sha1": "e0b8c77939c09731e67ed0dded5c268e4a3bac53"
-   },
-   "1.21.11": {
-    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/a3424de92ac619cd6f4c82b940e82f7eea48dc02/dl/over-visuals-1.21.11.jar",
-    "size": 62076696,
-    "sha1": "2bdae8386eba00ba3568afd7d915992b5bfa97d6"
-   },
-   "n": "Лого только у игроков с модом"
   }
  ]
 }
