@@ -1,6 +1,20 @@
 {
  "versions": [
   {
+   "v": "207",
+   "1.21.4": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/7493f4779d951fb53c8cb45fc72351f8f27576da/dl/over-visuals-1.21.4.jar",
+    "size": 62862403,
+    "sha1": "9f5948cabd282b2d04c558703b103ca6c5abc649"
+   },
+   "1.21.11": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/7493f4779d951fb53c8cb45fc72351f8f27576da/dl/over-visuals-1.21.11.jar",
+    "size": 62885182,
+    "sha1": "68b25ad7ecfc126acf7224d6e986b53a63396aff"
+   },
+   "n": "Better Hands не зависит от View Model"
+  },
+  {
    "v": "206",
    "1.21.4": {
     "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/50fec1f3fcf588cc9929903baac9294fb8fecc9d/dl/over-visuals-1.21.4.jar",
@@ -97,20 +111,6 @@
     "sha1": "378e054ae8cd791668effe8e7a5d79b8cdc33788"
    },
    "n": "Колесо Auto Swap, Fast Move, Target HUD"
-  },
-  {
-   "v": "199",
-   "1.21.4": {
-    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/bbd0b0c2b1c7530acd2e85be143f09aa8021aea5/dl/over-visuals-1.21.4.jar",
-    "size": 62159985,
-    "sha1": "cb3b6463902e9136087615605be7288686d62d02"
-   },
-   "1.21.11": {
-    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/bbd0b0c2b1c7530acd2e85be143f09aa8021aea5/dl/over-visuals-1.21.11.jar",
-    "size": 62183206,
-    "sha1": "a270e34334106e1c44c01759bf91845f31fc74bc"
-   },
-   "n": "Рука справа, 10 питомцев, Auto Swap"
   }
  ]
 }
