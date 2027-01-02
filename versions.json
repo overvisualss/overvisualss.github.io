@@ -1,6 +1,20 @@
 {
  "versions": [
   {
+   "v": "206",
+   "1.21.4": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/50fec1f3fcf588cc9929903baac9294fb8fecc9d/dl/over-visuals-1.21.4.jar",
+    "size": 62862595,
+    "sha1": "9508b390aa2f796a2672cab4a30f5b812a108856"
+   },
+   "1.21.11": {
+    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/50fec1f3fcf588cc9929903baac9294fb8fecc9d/dl/over-visuals-1.21.11.jar",
+    "size": 62885369,
+    "sha1": "ea76eab9f344eedcaa935bd46d28b7cf956f95eb"
+   },
+   "n": "Цельная рука от первого лица без среза"
+  },
+  {
    "v": "205",
    "1.21.4": {
     "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/41b70881319b821c6242699e29ff54302240585f/dl/over-visuals-1.21.4.jar",
@@ -97,20 +111,6 @@
     "sha1": "a270e34334106e1c44c01759bf91845f31fc74bc"
    },
    "n": "Рука справа, 10 питомцев, Auto Swap"
-  },
-  {
-   "v": "198",
-   "1.21.4": {
-    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/07d7c0ae6eda840bdfc218dbba4c4fb7ec9ba6d4/dl/over-visuals-1.21.4.jar",
-    "size": 62055675,
-    "sha1": "345e94c946b0d0dabff35195041a9d0cb09ff5e2"
-   },
-   "1.21.11": {
-    "url": "https://raw.githubusercontent.com/overvisualss/overvisualss.github.io/07d7c0ae6eda840bdfc218dbba4c4fb7ec9ba6d4/dl/over-visuals-1.21.11.jar",
-    "size": 62078931,
-    "sha1": "ef16e511b57933d0cd84a822c77f44d66962cc46"
-   },
-   "n": "Новое главное меню и фоны"
   }
  ]
 }
